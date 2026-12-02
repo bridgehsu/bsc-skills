@@ -1,10 +1,12 @@
 # `@bsc-skills/skills`
 
-文本型技能的 README 目录包。由 `bscskills.com` 通过 GitHub tag 依赖引入：
+文本型技能的 README 目录包。由 `bscskills.com` 通过 GitHub 依赖引入：
 
 ```json
-"@bsc-skills/skills": "github:bridgehsu/bsc-skills#v0.1.0"
+"@bsc-skills/skills": "github:bridgehsu/bsc-skills#4f03f33"
 ```
+
+（也可钉 tag，例如 `#v0.1.0`。）
 
 ## 结构
 

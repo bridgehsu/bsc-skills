@@ -18,7 +18,6 @@
   "scripts": {
     "gen": "node ./scripts/gen-catalog.mjs",
     "prepack": "node ./scripts/gen-catalog.mjs",
-    "prepare": "node ./scripts/gen-catalog.mjs",
     "pack:tgz": "pnpm pack"
   }
 }
