@@ -11,8 +11,7 @@
   },
   "files": [
     "src",
-    "hello",
-    "skill2",
+    "bnbskillcreator",
     "package.json"
   ],
   "scripts": {

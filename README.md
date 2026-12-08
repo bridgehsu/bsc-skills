@@ -14,6 +14,7 @@
 bsc-skills/
 ├── hello/README.md
 ├── skill2/README.md
+├── bnbskillcreator/README.md
 ├── scripts/gen-catalog.mjs
 └── src/
     ├── catalog.generated.ts   # 由 gen / prepare 生成
